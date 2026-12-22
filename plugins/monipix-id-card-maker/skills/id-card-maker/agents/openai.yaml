@@ -1,0 +1,16 @@
+interface:
+  display_name: "Image to 3D by Monipix"
+  short_description: "Make GLB models or CGI stills"
+  brand_color: "#9333EA"
+  default_prompt: "Turn my attached mug photo into a GLB, then add it to this product page with drag-to-rotate controls."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-id-card-maker"
+      description: "Turn a photo or sketch into a GLB model or a PNG/JPG CGI still. Use an existing GLB in a project."
+      transport: "streamable_http"
+      url: "https://mcp-id-card-maker.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

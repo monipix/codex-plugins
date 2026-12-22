@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-app-icon-maker": {
+      "url": "https://mcp-app-icon-maker.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "app-icon-maker"
+            ],
+            "authorizationUrl": "https://mcp-app-icon-maker.monipix.com/authorize",
+            "tokenUrl": "https://mcp-app-icon-maker.monipix.com/oauth/token",
+            "registrationUrl": "https://mcp-app-icon-maker.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

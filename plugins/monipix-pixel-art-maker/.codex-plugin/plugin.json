@@ -1,0 +1,46 @@
+{
+  "name": "monipix-pixel-art-maker",
+  "version": "1.0.0",
+  "description": "Generate crisp 8-bit, 16-bit, and 32-bit pixel art sprites, tilesets, game icons, and retro scenes with optional image references.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=pixel_art_maker&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=pixel_art_maker&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "pixel art maker",
+    "8-bit sprite",
+    "16-bit pixel art",
+    "game sprite generator",
+    "retro tileset",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Pixel Art Maker by Monipix",
+    "shortDescription": "Create 8-bit & 16-bit sprites",
+    "longDescription": "Craft authentic retro pixel art directly in chat through your connected Monipix account. Choose 8-bit NES, 16-bit SNES, 32-bit arcade, Game Boy mono, or isometric pixel styles across character sprites, tileset props, scene backgrounds, game icons, and dialogue portraits, optionally attach a reference photo, preview read-only preflight estimates before creating, and inspect finished pixel art inline.",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=pixel_art_maker&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=pixel_art_maker&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=pixel_art_maker&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=pixel_art_maker&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Create a 16-bit SNES pixel art knight character sprite holding a glowing emerald sword",
+      "Quote an isometric pixel art cozy alchemy shop diorama on a crisp pixel grid",
+      "Open Pixel Art Maker by Monipix studio to check bit eras, asset types, and recent sprites"
+    ],
+    "brandColor": "#15803D",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

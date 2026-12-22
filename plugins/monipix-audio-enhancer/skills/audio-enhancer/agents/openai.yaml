@@ -1,0 +1,16 @@
+interface:
+  display_name: "Monipix: Audio Enhancer"
+  short_description: "Denoise & enhance voice audio"
+  brand_color: "#FF5A36"
+  default_prompt: "Denoise, level, and clarify an uploaded audio or video recording."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-audio-enhancer"
+      description: "Imports audio or video files and applies spectral noise reduction, clarity EQ, dynamic compression, and EBU R128 loudness normalization with your connected Monipix account."
+      transport: "streamable_http"
+      url: "https://audio-enhancer.plugins.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

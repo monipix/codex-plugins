@@ -1,0 +1,16 @@
+interface:
+  display_name: "Tripo 3D by Monipix"
+  short_description: "Text & image to 3D GLB models"
+  brand_color: "#0E7490"
+  default_prompt: "Open Tripo 3D by Monipix studio to inspect text-to-3D, multiview modes, and PBR presets"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-color-picker"
+      description: "Opens Tripo 3D by Monipix studio, imports 1-4 object views, prepares read-only 3D GLB quotes, submits confirmed generation tasks, and polls GLB model delivery."
+      transport: "streamable_http"
+      url: "https://mcp-color-picker.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

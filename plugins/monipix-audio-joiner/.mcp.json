@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-audio-joiner": {
+      "url": "https://audio-joiner.plugins.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "audio-joiner"
+            ],
+            "authorizationUrl": "https://audio-joiner.plugins.monipix.com/authorize",
+            "tokenUrl": "https://audio-joiner.plugins.monipix.com/oauth/token",
+            "registrationUrl": "https://audio-joiner.plugins.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

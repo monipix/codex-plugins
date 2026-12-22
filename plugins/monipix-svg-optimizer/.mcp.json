@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-svg-optimizer": {
+      "url": "https://mcp-svg-optimizer.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "svg-optimizer"
+            ],
+            "authorizationUrl": "https://mcp-svg-optimizer.monipix.com/authorize",
+            "tokenUrl": "https://mcp-svg-optimizer.monipix.com/oauth/token",
+            "registrationUrl": "https://mcp-svg-optimizer.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

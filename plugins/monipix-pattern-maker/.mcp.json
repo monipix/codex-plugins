@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-pattern-maker": {
+      "url": "https://mcp-pattern-maker.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "pattern-maker"
+            ],
+            "authorizationUrl": "https://mcp-pattern-maker.monipix.com/authorize",
+            "tokenUrl": "https://mcp-pattern-maker.monipix.com/oauth/token",
+            "registrationUrl": "https://mcp-pattern-maker.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

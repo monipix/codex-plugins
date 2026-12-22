@@ -1,0 +1,459 @@
+{
+  "name": "monipix",
+  "interface": {
+    "displayName": "Monipix Official Plugins",
+    "description": "25 official Monipix multimodal AI plugins across 5 developer and creator packs (3D & Game Assets, Video Studio, Web & App Launch, Audio & Voice, Media & PDF Utilities) powered by Remote MCP and OAuth 2.1."
+  },
+  "plugins": [
+    {
+      "name": "monipix-color-picker",
+      "displayName": "Tripo 3D by Monipix",
+      "version": "1.0.1",
+      "description": "Generate downloadable glTF 2.0 (.glb) 3D models from text prompts or 1 to 4 object reference views (front, left, back, right) in Clay, PBR, or PBR HD with Tripo 3D by Monipix. Independent third-party access operated by SailorFlow LLC.",
+      "category": "Creativity",
+      "pack": "Monipix 3D & Game Assets Pack",
+      "packId": "3d",
+      "mcpUrl": "https://mcp-color-picker.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-color-picker"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-cmyk-to-rgb",
+      "displayName": "Seed3D by Monipix",
+      "version": "1.2.0",
+      "description": "Reconstruct a Seed3D 3.0 4K/8K PBR GLB 3D mesh from 1-6 reference views, import a GLB into Codex, or create a 3D CGI render.",
+      "category": "Creativity",
+      "pack": "Monipix 3D & Game Assets Pack",
+      "packId": "3d",
+      "mcpUrl": "https://mcp-cmyk-to-rgb.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-cmyk-to-rgb"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-id-card-maker",
+      "displayName": "Image to 3D by Monipix",
+      "version": "1.2.0",
+      "description": "Turn a photo or sketch into a GLB model or a PNG/JPG CGI still. Use an existing GLB in a project.",
+      "category": "Creativity",
+      "pack": "Monipix 3D & Game Assets Pack",
+      "packId": "3d",
+      "mcpUrl": "https://mcp-id-card-maker.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-id-card-maker"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-pixel-art-maker",
+      "displayName": "Pixel Art Maker by Monipix",
+      "version": "1.0.0",
+      "description": "Generate crisp 8-bit, 16-bit, and 32-bit pixel art sprites, tilesets, game icons, and retro scenes with optional image references.",
+      "category": "Creativity",
+      "pack": "Monipix 3D & Game Assets Pack",
+      "packId": "3d",
+      "mcpUrl": "https://mcp-pixel-art-maker.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-pixel-art-maker"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-fantasy-map-maker",
+      "displayName": "Fantasy Map Maker by Monipix",
+      "version": "1.0.1",
+      "description": "Design hand-drawn parchment world maps, RPG continents, city cartography, and dungeon battlemaps with crisp labels via Monipix.",
+      "category": "Creativity",
+      "pack": "Monipix 3D & Game Assets Pack",
+      "packId": "3d",
+      "mcpUrl": "https://mcp-fantasy-map-maker.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-fantasy-map-maker"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-badge-maker",
+      "displayName": "Kling 4.5 by Monipix",
+      "version": "1.0.3",
+      "description": "Direct unbroken 3-45s single-take AI videos in 480p draft or 1080p Full HD from text prompts or start and ending keyframes using Kling 4.5 via third-party Monipix access.",
+      "category": "Creativity",
+      "pack": "Monipix Video Studio Pack",
+      "packId": "video",
+      "mcpUrl": "https://mcp-badge-maker.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-badge-maker"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-seedance-2-5",
+      "displayName": "Seedance 2.5 by Monipix",
+      "version": "1.0.3",
+      "description": "Generate 4-30s audio-native videos up to 4K using Seedance 2.5 and Seedance 2.5 Flash via third-party Monipix access.",
+      "category": "Creativity",
+      "pack": "Monipix Video Studio Pack",
+      "packId": "video",
+      "mcpUrl": "https://mcp-seedance-2-5.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-seedance-2-5"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-dpi-converter",
+      "displayName": "Veo 3.1 by Monipix",
+      "version": "1.0.1",
+      "description": "Generate 4-8s Veo 3.1 720p & 1080p audio-native videos from text or reference photos via third-party Monipix access.",
+      "category": "Creativity",
+      "pack": "Monipix Video Studio Pack",
+      "packId": "video",
+      "mcpUrl": "https://mcp-dpi-converter.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-dpi-converter"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-portrait-generator",
+      "displayName": "HappyWan by Monipix",
+      "version": "1.1.2",
+      "description": "Generate 2-45s 480p, 720p, and 1080p text-to-video and image-to-video clips with native audio using HappyWan 1.0 via independent third-party Monipix access.",
+      "category": "Creativity",
+      "pack": "Monipix Video Studio Pack",
+      "packId": "video",
+      "mcpUrl": "https://mcp-portrait-generator.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-portrait-generator"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-pattern-maker",
+      "displayName": "Grok Imagine Video by Monipix",
+      "version": "1.0.1",
+      "description": "Create, edit, and extend 1-15s audio-native AI videos up to 1080p across xAI Grok Imagine Video 1.5 Lite, 1.5 Pro, first+last frames, up to 14 references, Video Edit, and Video Extend via third-party Monipix access.",
+      "category": "Creativity",
+      "pack": "Monipix Video Studio Pack",
+      "packId": "video",
+      "mcpUrl": "https://mcp-pattern-maker.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-pattern-maker"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-coat-of-arms",
+      "displayName": "Nano Banana 3 by Monipix",
+      "version": "1.0.3",
+      "description": "Generate 1K-4K images, native RGBA transparent PNGs, editable layered SVGs, direct 4K upscales, subject cutouts, and 3-6 layer PNG splits with Nano Banana 3 via third-party Monipix access.",
+      "category": "Creativity",
+      "pack": "Monipix Web & App Launch Pack",
+      "packId": "web",
+      "mcpUrl": "https://mcp-coat-of-arms.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-coat-of-arms"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-ticket-maker",
+      "displayName": "Nano Banana Pro by Monipix",
+      "version": "1.0.2",
+      "description": "Create high-detail 1K, 2K, and native 4K editorial and typography images with crisp text layout, web search grounding, and up to 4 reference images using Nano Banana Pro via third-party Monipix access.",
+      "category": "Creativity",
+      "pack": "Monipix Web & App Launch Pack",
+      "packId": "web",
+      "mcpUrl": "https://mcp-ticket-maker.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-ticket-maker"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-tiff-to-jpg",
+      "displayName": "Midjourney by Monipix",
+      "version": "1.0.2",
+      "description": "Create Midjourney V9 4-grids, 24-sketch draft explorations, 2K HD renders, variations, remix, retexture, and transparent cutouts via Monipix.",
+      "category": "Creativity",
+      "pack": "Monipix Web & App Launch Pack",
+      "packId": "web",
+      "mcpUrl": "https://mcp-tiff-to-jpg.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-tiff-to-jpg"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-app-icon-maker",
+      "displayName": "App Icon Maker by Monipix",
+      "version": "1.0.0",
+      "description": "Design centered 1:1 iOS, Android, and macOS app icons in glassmorphism, 3D clay, flat minimal, neon gradient, and metallic styles via Monipix.",
+      "category": "Creativity",
+      "pack": "Monipix Web & App Launch Pack",
+      "packId": "web",
+      "mcpUrl": "https://mcp-app-icon-maker.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-app-icon-maker"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-image-vectorizer",
+      "displayName": "Image Vectorizer by Monipix",
+      "version": "1.0.0",
+      "description": "Trace raster PNG, JPG, and WebP artwork into multi-layer SVG vector contours with speckle filtering and smooth Bezier paths using Monipix.",
+      "category": "Creativity",
+      "pack": "Monipix Web & App Launch Pack",
+      "packId": "web",
+      "mcpUrl": "https://mcp-image-vectorizer.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-image-vectorizer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-sticker-maker",
+      "displayName": "Mureka V9.5 by Monipix",
+      "version": "1.0.1",
+      "description": "Generate original AI songs with structured lyrics or instrumental music tracks (2 to 5 minutes) using Mureka V9.5 by Monipix.",
+      "category": "Creativity",
+      "pack": "Monipix Audio & Voice Pack",
+      "packId": "audio",
+      "mcpUrl": "https://sticker-maker.plugins.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-sticker-maker"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-ico-converter",
+      "displayName": "ACE Music by Monipix",
+      "version": "1.1.0",
+      "description": "Create 30s to 240s studio songs and instrumentals with genre tags, custom lyrics, and reproducible seeds via ACE Music by Monipix.",
+      "category": "Creativity",
+      "pack": "Monipix Audio & Voice Pack",
+      "packId": "audio",
+      "mcpUrl": "https://mcp-ico-converter.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-ico-converter"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-audio-enhancer",
+      "displayName": "Monipix: Audio Enhancer",
+      "version": "1.0.0",
+      "description": "Denoise, level, and clarify voice recordings, podcasts, or video audio tracks with studio presets and loudness normalization with your connected Monipix account.",
+      "category": "Productivity",
+      "pack": "Monipix Audio & Voice Pack",
+      "packId": "audio",
+      "mcpUrl": "https://audio-enhancer.plugins.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-audio-enhancer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-audio-joiner",
+      "displayName": "Monipix: Audio Joiner",
+      "version": "1.0.0",
+      "description": "Merge 2 to 6 audio clips (MP3, WAV, M4A, OGG, FLAC) into one seamless track with optional crossfade and loudness normalization with your connected Monipix account.",
+      "category": "Productivity",
+      "pack": "Monipix Audio & Voice Pack",
+      "packId": "audio",
+      "mcpUrl": "https://audio-joiner.plugins.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-audio-joiner"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-ai-commercial",
+      "displayName": "OmniHuman 2 by Monipix",
+      "version": "1.0.1",
+      "description": "Animate a portrait with a recorded voice using OmniHuman 2 by Monipix.",
+      "category": "Creativity",
+      "pack": "Monipix Audio & Voice Pack",
+      "packId": "audio",
+      "mcpUrl": "https://mcp-ai-commercial.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-ai-commercial"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-image-upscaler",
+      "displayName": "Monipix AI Image Upscaler",
+      "version": "1.1.0",
+      "description": "Upscale photos and graphics to 2K, 4K, 8K, and 16K with pixel-preserving super-resolution on Monipix.",
+      "category": "Creativity",
+      "pack": "Monipix Media & PDF Utilities",
+      "packId": "media",
+      "mcpUrl": "https://image-upscaler.plugins.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-image-upscaler"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-youtube-banner",
+      "displayName": "YouTube Banner by Monipix",
+      "version": "1.0.0",
+      "description": "Create widescreen 16:9 safe-zone channel banner art for gaming, tech, vlog, finance, education, and music creators via Monipix.",
+      "category": "Creativity",
+      "pack": "Monipix Media & PDF Utilities",
+      "packId": "media",
+      "mcpUrl": "https://mcp-youtube-banner.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-youtube-banner"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-webp-to-jpg",
+      "displayName": "Monipix: WebP to JPG",
+      "version": "1.0.0",
+      "description": "Convert WebP images into high-quality JPG or lossless PNG with quality, transparency background fill, and resize controls using Monipix.",
+      "category": "Productivity",
+      "pack": "Monipix Media & PDF Utilities",
+      "packId": "media",
+      "mcpUrl": "https://webp-to-jpg.plugins.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-webp-to-jpg"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-svg-optimizer",
+      "displayName": "SVG Optimizer by Monipix",
+      "version": "1.0.0",
+      "description": "Minify SVG vectors by rounding path precision, stripping comments, removing editor namespaces, and collapsing empty groups using Monipix.",
+      "category": "Creativity",
+      "pack": "Monipix Media & PDF Utilities",
+      "packId": "media",
+      "mcpUrl": "https://mcp-svg-optimizer.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-svg-optimizer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    },
+    {
+      "name": "monipix-merge-pdf",
+      "displayName": "Monipix: Merge PDF",
+      "version": "1.0.0",
+      "description": "Combine 2 to 20 PDF files in custom order with optional page-range selection and custom output filename with your connected Monipix account.",
+      "category": "Productivity",
+      "pack": "Monipix Media & PDF Utilities",
+      "packId": "media",
+      "mcpUrl": "https://merge-pdf.plugins.monipix.com/mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/monipix-merge-pdf"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    }
+  ]
+}

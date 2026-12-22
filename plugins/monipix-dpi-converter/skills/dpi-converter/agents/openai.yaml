@@ -1,0 +1,16 @@
+interface:
+  display_name: "Veo 3.1 by Monipix"
+  short_description: "4-8s Veo 3.1 audio AI videos"
+  brand_color: "#4F46E5"
+  default_prompt: "Quote a 4s 720p 16:9 Veo 3.1 video of rain shimmering on Tokyo neon asphalt at night"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-dpi-converter"
+      description: "Opens Veo 3.1 by Monipix studio, uploads reference frames, prepares preflight estimates, starts audio-native video generation, and polls status."
+      transport: "streamable_http"
+      url: "https://mcp-dpi-converter.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

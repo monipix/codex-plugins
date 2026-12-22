@@ -1,0 +1,46 @@
+{
+  "name": "monipix-webp-to-jpg",
+  "version": "1.0.0",
+  "description": "Convert WebP images into high-quality JPG or lossless PNG with quality, transparency background fill, and resize controls using Monipix.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=webp_to_jpg&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=webp_to_jpg&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "webp to jpg",
+    "webp to png",
+    "convert webp",
+    "webp converter",
+    "change webp to jpeg",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Monipix: WebP to JPG",
+    "shortDescription": "Convert WebP to JPG or PNG",
+    "longDescription": "Convert WebP images into universal JPG or lossless PNG files directly in chat with your connected Monipix account. Control JPEG quality (60–100), pick a custom hex background color for transparent WebP areas, auto-orient EXIF metadata, optionally resize up to 4096px, preview inline, and download immediately.",
+    "developerName": "SailorFlow LLC",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=webp_to_jpg&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=webp_to_jpg&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=webp_to_jpg&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=webp_to_jpg&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Convert this WebP image into a 95% quality JPG",
+      "Turn this transparent WebP sticker into a lossless PNG",
+      "Convert this WebP photo to JPG resized to 1600px max width"
+    ],
+    "brandColor": "#FF5A36",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

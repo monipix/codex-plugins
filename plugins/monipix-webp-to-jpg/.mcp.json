@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-webp-to-jpg": {
+      "url": "https://webp-to-jpg.plugins.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "webp-to-jpg"
+            ],
+            "authorizationUrl": "https://webp-to-jpg.plugins.monipix.com/authorize",
+            "tokenUrl": "https://webp-to-jpg.plugins.monipix.com/oauth/token",
+            "registrationUrl": "https://webp-to-jpg.plugins.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

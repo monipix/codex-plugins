@@ -1,0 +1,47 @@
+{
+  "name": "monipix-audio-joiner",
+  "version": "1.0.0",
+  "description": "Merge 2 to 6 audio clips (MP3, WAV, M4A, OGG, FLAC) into one seamless track with optional crossfade and loudness normalization with your connected Monipix account.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=audio_joiner&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=audio_joiner&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "audio joiner",
+    "merge audio",
+    "combine mp3",
+    "join audio files",
+    "mp3 merger",
+    "crossfade audio",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Monipix: Audio Joiner",
+    "shortDescription": "Join & merge audio clips",
+    "longDescription": "Join 2 to 6 audio files in exact sequence directly in chat with your connected Monipix account. Combine MP3, WAV, M4A, AAC, OGG, FLAC, or audio tracks from video files into a single clean MP3, WAV, M4A, or OGG download, with optional 0.5-3 second smooth crossfades and -16 LUFS loudness normalization.",
+    "developerName": "SailorFlow LLC",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=audio_joiner&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=audio_joiner&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=audio_joiner&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=audio_joiner&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Join these two attached MP3 clips into a single MP3 track",
+      "Merge my intro, interview, and outro WAV files with a 2-second crossfade and loudness normalization",
+      "Combine these three M4A voice memos into one clean 192k MP3 file"
+    ],
+    "brandColor": "#7C3AED",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

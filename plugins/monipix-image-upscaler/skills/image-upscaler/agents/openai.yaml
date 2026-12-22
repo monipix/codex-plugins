@@ -1,0 +1,16 @@
+interface:
+  display_name: "Monipix AI Image Upscaler"
+  short_description: "Upscale images to 2K\u201316K"
+  brand_color: "#FF5A36"
+  default_prompt: "Upscale this attached photo 4x to crisp 4K resolution."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-image-upscaler"
+      description: "Imports a source image, prepares preflight estimates, runs pixel-preserving 2x–16x super-resolution, and displays Before/After comparison."
+      transport: "streamable_http"
+      url: "https://image-upscaler.plugins.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

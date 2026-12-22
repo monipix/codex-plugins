@@ -1,0 +1,48 @@
+{
+  "name": "monipix-color-picker",
+  "version": "1.0.1",
+  "description": "Generate downloadable glTF 2.0 (.glb) 3D models from text prompts or 1 to 4 object reference views (front, left, back, right) in Clay, PBR, or PBR HD with Tripo 3D by Monipix. Independent third-party access operated by SailorFlow LLC.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=color_picker&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=color_picker&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "tripo 3d",
+    "image to 3d",
+    "text to 3d",
+    "glb generator",
+    "3d mesh",
+    "multiview 3d",
+    "gltf 2.0",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Tripo 3D by Monipix",
+    "shortDescription": "Text & image to 3D GLB models",
+    "longDescription": "Create self-contained, downloadable glTF 2.0 (.glb) 3D triangle meshes directly in chat with Tripo 3D by Monipix. Reconstruct static props, furniture, ceramics, product prototypes, and architectural details from a single front object photo, 2 to 4 multiview angles (front plus optional left, back, and right), or a descriptive text prompt up to 1,024 characters. Choose untextured Clay geometry, standard baked PBR textures, or detailed PBR HD materials with optional custom triangle face limits (20,000 to 1,500,000). Independent third-party access operated by SailorFlow LLC; Tripo is a trademark of its respective owner and Monipix is an independent application.",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=color_picker&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=color_picker&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=color_picker&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=color_picker&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Open Tripo 3D by Monipix studio to inspect text-to-3D, multiview modes, and PBR presets",
+      "Quote a PBR 3D GLB mesh of a vintage brass compass with engraved bezel rings",
+      "Import this front photo and quote a PBR HD 3D GLB model with Tripo 3D by Monipix"
+    ],
+    "brandColor": "#0E7490",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

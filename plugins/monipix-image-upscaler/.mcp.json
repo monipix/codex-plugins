@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-image-upscaler": {
+      "url": "https://image-upscaler.plugins.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "image-upscaler"
+            ],
+            "authorizationUrl": "https://image-upscaler.plugins.monipix.com/authorize",
+            "tokenUrl": "https://image-upscaler.plugins.monipix.com/oauth/token",
+            "registrationUrl": "https://image-upscaler.plugins.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

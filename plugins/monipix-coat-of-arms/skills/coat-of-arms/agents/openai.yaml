@@ -1,0 +1,16 @@
+interface:
+  display_name: "Nano Banana 3 by Monipix"
+  short_description: "Nano Banana 3 4K, SVG & PNG"
+  brand_color: "#B45309"
+  default_prompt: "Create a 1K transparent RGBA PNG sticker of a vintage brass compass with Nano Banana 3"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-coat-of-arms"
+      description: "Opens Nano Banana 3 studio, uploads up to 14 references, prepares preflight estimates, runs 5 workflows (generate, 4K upscale, layered SVG, RGBA cutout, layer split), and checks status."
+      transport: "streamable_http"
+      url: "https://mcp-coat-of-arms.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

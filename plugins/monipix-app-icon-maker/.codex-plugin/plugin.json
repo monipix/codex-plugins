@@ -1,0 +1,47 @@
+{
+  "name": "monipix-app-icon-maker",
+  "version": "1.0.0",
+  "description": "Design centered 1:1 iOS, Android, and macOS app icons in glassmorphism, 3D clay, flat minimal, neon gradient, and metallic styles via Monipix.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=app_icon_maker&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=app_icon_maker&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "app icon maker",
+    "ios app icon",
+    "android icon",
+    "macos icon",
+    "3d clay icon",
+    "flat minimal icon",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "App Icon Maker by Monipix",
+    "shortDescription": "1:1 iOS, Android & macOS icons",
+    "longDescription": "Create crisp, silhouette-readable 1:1 app icons tailored for iOS squircle masks, Android adaptive keylines, and macOS docks directly in chat through your connected Monipix account. Choose glassmorphism, 3D clay, flat minimal, neon gradient, or metallic emblem finishes, attach an optional reference sketch, preview read-only preflight estimates before creating, and inspect outputs inline.",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=app_icon_maker&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=app_icon_maker&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=app_icon_maker&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=app_icon_maker&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Design a 3D clay 1:1 iOS app icon featuring a folded origami compass needle in cobalt and warm coral",
+      "Quote a 2K glassmorphism macOS app icon for a minimalist audio waveform studio",
+      "Open App Icon Maker by Monipix studio to check icon styles, platform keylines, and recent icons"
+    ],
+    "brandColor": "#7C3AED",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

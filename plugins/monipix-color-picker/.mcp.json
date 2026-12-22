@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-color-picker": {
+      "url": "https://mcp-color-picker.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "color-picker"
+            ],
+            "authorizationUrl": "https://mcp-color-picker.monipix.com/authorize",
+            "tokenUrl": "https://mcp-color-picker.monipix.com/oauth/token",
+            "registrationUrl": "https://mcp-color-picker.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

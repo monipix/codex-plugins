@@ -1,0 +1,44 @@
+{
+  "name": "monipix-ai-commercial",
+  "version": "1.0.1",
+  "description": "Animate a portrait with a recorded voice using OmniHuman 2 by Monipix.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=ai_commercial&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=ai_commercial&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "OmniHuman 2",
+    "portrait animation",
+    "audio-driven video",
+    "Monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "OmniHuman 2 by Monipix",
+    "shortDescription": "Animate a portrait with audio",
+    "longDescription": "Turn a JPEG or PNG portrait and a 4–300 second MP3 or WAV recording into a video. Confirm permission to use the likeness and voice, review the recording duration, then create the video. Monipix is operated by SailorFlow LLC. OmniHuman is a trademark of ByteDance. Monipix is an independent application.",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=ai_commercial&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=ai_commercial&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=ai_commercial&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=ai_commercial&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Show the portrait and recording requirements.",
+      "Prepare a portrait video from my authorized photo and recording.",
+      "Check the status of my portrait video."
+    ],
+    "brandColor": "#047857",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

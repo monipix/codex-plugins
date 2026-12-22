@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-ico-converter": {
+      "url": "https://mcp-ico-converter.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "ico-converter"
+            ],
+            "authorizationUrl": "https://mcp-ico-converter.monipix.com/authorize",
+            "tokenUrl": "https://mcp-ico-converter.monipix.com/oauth/token",
+            "registrationUrl": "https://mcp-ico-converter.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

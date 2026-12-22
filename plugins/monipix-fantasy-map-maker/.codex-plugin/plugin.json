@@ -1,0 +1,47 @@
+{
+  "name": "monipix-fantasy-map-maker",
+  "version": "1.0.1",
+  "description": "Design hand-drawn parchment world maps, RPG continents, city cartography, and dungeon battlemaps with crisp labels via Monipix.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=fantasy_map_maker&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=fantasy_map_maker&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "fantasy map maker",
+    "rpg world map",
+    "dungeon battlemap",
+    "parchment cartography",
+    "dnd map",
+    "city map",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Fantasy Map Maker by Monipix",
+    "shortDescription": "Draw fantasy world & RPG maps",
+    "longDescription": "Illustrate tabletop RPG world continents, regional kingdoms, walled fantasy cities, nautical archipelagos, and top-down dungeon battlemaps directly in chat through your connected Monipix account. Choose aged parchment ink, hand-tinted watercolor, engraved atlas, dark tactical, or topographic styles with readable custom place labels, attach an optional sketch reference, preview read-only preflight estimates before creating, and inspect finished maps inline. Provided by Monipix (SailorFlow LLC).",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=fantasy_map_maker&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=fantasy_map_maker&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=fantasy_map_maker&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=fantasy_map_maker&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Quote an aged parchment continent map with northern frost peaks, central emerald bay, and crisp kingdom labels",
+      "Create a 2K top-down tabletop dungeon battlemap of a sunken stone temple with torchlit corridors",
+      "Open Fantasy Map Maker by Monipix studio to explore cartography styles and models"
+    ],
+    "brandColor": "#92400E",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

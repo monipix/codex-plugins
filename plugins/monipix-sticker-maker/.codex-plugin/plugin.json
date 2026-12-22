@@ -1,0 +1,47 @@
+{
+  "name": "monipix-sticker-maker",
+  "version": "1.0.1",
+  "description": "Generate original AI songs with structured lyrics or instrumental music tracks (2 to 5 minutes) using Mureka V9.5 by Monipix.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=sticker_maker&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=sticker_maker&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "mureka",
+    "mureka v9.5",
+    "ai music generator",
+    "ai song generator",
+    "lyrics to song",
+    "instrumental music",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Mureka V9.5 by Monipix",
+    "shortDescription": "AI songs & instrumental music",
+    "longDescription": "Generate original AI songs with lyrics or instrumental music tracks directly in chat with Mureka V9.5 by Monipix. Compose full 2 to 5 minute songs from structured [Verse] and [Chorus] lyrics with optional style direction, duration (120 to 300 seconds or automatic), and lead singer register (female or male), or produce pure instrumental arrangements from a musical prompt, then listen in the built-in audio and timed lyrics studio. Independent third-party access operated by SailorFlow LLC. Mureka is a trademark of its respective owner. Monipix is an independent application.",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=sticker_maker&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=sticker_maker&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=sticker_maker&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_campaign=sticker_maker&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Open Mureka V9.5 by Monipix audio studio to view song and instrumental workflows",
+      "Plan a 180-second synth-pop song arrangement at 112 BPM with Mureka V9.5 by Monipix",
+      "Compose an indie pop song with [Verse] and [Chorus] lyrics and request a quote first"
+    ],
+    "brandColor": "#FF5A36",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,16 @@
+interface:
+  display_name: "Monipix: Merge PDF"
+  short_description: "Combine multiple PDF files"
+  brand_color: "#FF5A36"
+  default_prompt: "Combine these uploaded PDF files in order into one clean PDF document."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-merge-pdf"
+      description: "Imports 2 to 20 PDF files into Monipix storage and merges them in user-specified order with optional page ranges."
+      transport: "streamable_http"
+      url: "https://merge-pdf.plugins.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

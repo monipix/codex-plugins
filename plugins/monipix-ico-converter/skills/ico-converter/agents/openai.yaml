@@ -1,0 +1,16 @@
+interface:
+  display_name: "ACE Music by Monipix"
+  short_description: "ACE-Step 4-min AI song studio"
+  brand_color: "#7C3AED"
+  default_prompt: "Quote a 60s ACE Music acoustic indie folk track with warm fingerpicked guitar and soft harmonies"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-ico-converter"
+      description: "Opens ACE Music by Monipix studio, prepares 30s-240s preflight estimates, composes ACE-Step vocal songs or instrumentals, and polls status."
+      transport: "streamable_http"
+      url: "https://mcp-ico-converter.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

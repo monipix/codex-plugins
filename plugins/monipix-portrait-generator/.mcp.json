@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-portrait-generator": {
+      "url": "https://mcp-portrait-generator.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "portrait-generator"
+            ],
+            "authorizationUrl": "https://mcp-portrait-generator.monipix.com/authorize",
+            "tokenUrl": "https://mcp-portrait-generator.monipix.com/oauth/token",
+            "registrationUrl": "https://mcp-portrait-generator.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

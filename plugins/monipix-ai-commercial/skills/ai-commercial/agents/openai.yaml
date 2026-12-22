@@ -1,0 +1,16 @@
+interface:
+  display_name: "OmniHuman 2 by Monipix"
+  short_description: "Animate a portrait with audio"
+  brand_color: "#047857"
+  default_prompt: "Show the portrait and recording requirements."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-ai-commercial"
+      description: "Import media, prepare a portrait video, confirm creation, and retrieve the result."
+      transport: "streamable_http"
+      url: "https://mcp-ai-commercial.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

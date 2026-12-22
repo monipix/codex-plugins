@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-merge-pdf": {
+      "url": "https://merge-pdf.plugins.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "merge-pdf"
+            ],
+            "authorizationUrl": "https://merge-pdf.plugins.monipix.com/authorize",
+            "tokenUrl": "https://merge-pdf.plugins.monipix.com/oauth/token",
+            "registrationUrl": "https://merge-pdf.plugins.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

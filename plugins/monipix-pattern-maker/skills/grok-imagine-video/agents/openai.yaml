@@ -1,0 +1,16 @@
+interface:
+  display_name: "Grok Imagine Video by Monipix"
+  short_description: "Grok Imagine 1.5 video studio"
+  brand_color: "#6366F1"
+  default_prompt: "Quote a 1s 480p 16:9 Grok Imagine 1.5 Lite video of warm evening waves breaking beside volcanic sea cliffs"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-pattern-maker"
+      description: "Opens Grok Imagine Video studio, imports images or source clips, prepares preflight estimates, runs 6 video creation/edit/extend workflows, and checks status."
+      transport: "streamable_http"
+      url: "https://mcp-pattern-maker.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

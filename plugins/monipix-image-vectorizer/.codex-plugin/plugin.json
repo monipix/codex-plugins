@@ -1,0 +1,46 @@
+{
+  "name": "monipix-image-vectorizer",
+  "version": "1.0.0",
+  "description": "Trace raster PNG, JPG, and WebP artwork into multi-layer SVG vector contours with speckle filtering and smooth Bezier paths using Monipix.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=image_vectorizer&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=image_vectorizer&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "image vectorizer",
+    "raster to vector",
+    "image to svg",
+    "vector tracer",
+    "svg converter",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Image Vectorizer by Monipix",
+    "shortDescription": "Trace raster images into SVG",
+    "longDescription": "Convert raster artwork, emblems, sketches, and graphic marks into scalable multi-layer SVG vector paths with your connected Monipix account. Choose multicolor, monochrome, line art, technical blueprint, or cutout silhouette modes with configurable layer counts, connected-component speckle filtering, curve smoothing, and coordinate precision.",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=image_vectorizer&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=image_vectorizer&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=image_vectorizer&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=image_vectorizer&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Trace this PNG emblem into a 6-layer multicolor SVG with background removal",
+      "Convert this ink sketch into a clean line_art SVG vector file",
+      "Inspect vectorization modes and smoothing limits in Image Vectorizer by Monipix"
+    ],
+    "brandColor": "#0F766E",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

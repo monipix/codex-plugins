@@ -1,0 +1,16 @@
+interface:
+  display_name: "Image Vectorizer by Monipix"
+  short_description: "Trace raster images into SVG"
+  brand_color: "#0F766E"
+  default_prompt: "Trace this PNG emblem into a 6-layer multicolor SVG with background removal"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-image-vectorizer"
+      description: "Opens Image Vectorizer by Monipix studio, imports source files, preflights parameters, and runs deterministic processing."
+      transport: "streamable_http"
+      url: "https://mcp-image-vectorizer.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

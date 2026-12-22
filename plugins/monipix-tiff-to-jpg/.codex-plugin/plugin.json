@@ -1,0 +1,46 @@
+{
+  "name": "monipix-tiff-to-jpg",
+  "version": "1.0.2",
+  "description": "Create Midjourney V9 4-grids, 24-sketch draft explorations, 2K HD renders, variations, remix, retexture, and transparent cutouts via Monipix.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=tiff_to_jpg&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=tiff_to_jpg&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "midjourney",
+    "midjourney v9",
+    "ai art generator",
+    "concept art",
+    "style reference",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Midjourney by Monipix",
+    "shortDescription": "Midjourney V9 4-grids & 2K",
+    "longDescription": "Generate and refine imagery with Midjourney V9 directly in chat through your connected Monipix account across five native workflows: fast 4-image grids or draft 24-sketch explorations, 2K HD renders, subtle or strong variations, prompt remix, object retexture, and background removal, complete with stylize, chaos, weird, raw, tile, seed, and style reference controls. Independent third-party access provided by Monipix (SailorFlow LLC).",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=tiff_to_jpg&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=tiff_to_jpg&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=tiff_to_jpg&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=tiff_to_jpg&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Create a dramatic atmospheric Midjourney V9 concept art 4-grid of a sunken library --ar 16:9",
+      "Quote a 2K HD Midjourney V9 editorial ceramic vase composition with dramatic shadowplay",
+      "Open Midjourney by Monipix studio to inspect V9 workflows, style flags, and recent grids"
+    ],
+    "brandColor": "#B45309",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "monipix-cmyk-to-rgb",
+  "version": "1.2.0",
+  "description": "Reconstruct a Seed3D 3.0 4K/8K PBR GLB 3D mesh from 1-6 reference views, import a GLB into Codex, or create a 3D CGI render.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=cmyk_to_rgb&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=cmyk_to_rgb&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "seed3d",
+    "seed3d 3.0",
+    "image to 3d",
+    "multiview to 3d",
+    "glb",
+    "3d model",
+    "pbr mesh",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Seed3D by Monipix",
+    "shortDescription": "Seed3D 3.0 GLB & 3D CGI studio",
+    "longDescription": "Reconstruct a downloadable static GLB 3D mesh from 1 to 6 reference views (front plus optional back, left, right, top, and bottom) with Seed3D 3.0, import a delivered Monipix GLB into a Codex workspace, or create a stylized 3D CGI still render (PNG/JPG). Select low (~300K faces) through ultra (~2.5M faces) geometry density and 4K PBR, 8K PBR, or untextured clay materials, review a read-only estimate before confirming, and inspect or integrate the finished GLB in Three.js, React Three Fiber, Godot, or Blender. Independent third-party access operated by Monipix (SailorFlow LLC).",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=cmyk_to_rgb&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=cmyk_to_rgb&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=cmyk_to_rgb&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=cmyk_to_rgb&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Turn my attached ceramic mug photo into a Seed3D 3.0 4K PBR GLB 3D model and quote the estimate first",
+      "Upload my front and back sneaker photos and quote a high-detail Seed3D 3.0 GLB mesh. Quote only.",
+      "Open Seed3D by Monipix studio to select photos, geometry and material for a GLB"
+    ],
+    "brandColor": "#7C3AED",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

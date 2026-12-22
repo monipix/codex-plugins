@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-ai-commercial": {
+      "url": "https://mcp-ai-commercial.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "ai-commercial"
+            ],
+            "authorizationUrl": "https://mcp-ai-commercial.monipix.com/authorize",
+            "tokenUrl": "https://mcp-ai-commercial.monipix.com/oauth/token",
+            "registrationUrl": "https://mcp-ai-commercial.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

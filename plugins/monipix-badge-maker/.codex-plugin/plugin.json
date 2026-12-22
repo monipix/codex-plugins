@@ -1,0 +1,48 @@
+{
+  "name": "monipix-badge-maker",
+  "version": "1.0.3",
+  "description": "Direct unbroken 3-45s single-take AI videos in 480p draft or 1080p Full HD from text prompts or start and ending keyframes using Kling 4.5 via third-party Monipix access.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=badge_maker&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=badge_maker&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "kling 4.5",
+    "ai video generator",
+    "text to video",
+    "image to video",
+    "single take video",
+    "first last frame",
+    "1080p video",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Kling 4.5 by Monipix",
+    "shortDescription": "3-45s Kling 4.5 AI videos",
+    "longDescription": "Direct unbroken 3-45s single-take text-to-video and image-to-video scenes directly in chat through your connected Monipix account, backed by Kling 4.5. Draft camera choreography fast at 480p, render crisp 1080p Full HD across six frame shapes (16:9, 9:16, 1:1, 21:9, 4:3, 3:4), and anchor smooth transitions or steady-landmark time-lapses with a starting photo plus an optional ending keyframe. Preview read-only preflight estimates before creating and play MP4 outputs inline. Independent third-party access provided by Monipix (SailorFlow LLC).",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=badge_maker&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=badge_maker&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=badge_maker&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=badge_maker&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Quote a 5s 1080p 16:9 Kling 4.5 coastal convertible low-wheel to aerial orbit shot",
+      "Create a 3s 480p 16:9 Kling 4.5 time-lapse of winter snow melting into wildflowers around an oak",
+      "Open Kling 4.5 by Monipix studio to review 3-45s options, frame shapes, and my balance"
+    ],
+    "brandColor": "#0369A1",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

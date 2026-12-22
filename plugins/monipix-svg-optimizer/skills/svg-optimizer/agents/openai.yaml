@@ -1,0 +1,16 @@
+interface:
+  display_name: "SVG Optimizer by Monipix"
+  short_description: "Minify and clean SVG files"
+  brand_color: "#7C3AED"
+  default_prompt: "Optimize this SVG file with 2-decimal precision and strip editor namespaces"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-svg-optimizer"
+      description: "Opens SVG Optimizer by Monipix studio, imports source files, preflights parameters, and runs deterministic processing."
+      transport: "streamable_http"
+      url: "https://mcp-svg-optimizer.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

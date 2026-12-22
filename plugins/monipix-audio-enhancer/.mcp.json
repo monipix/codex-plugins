@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-audio-enhancer": {
+      "url": "https://audio-enhancer.plugins.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "audio-enhancer"
+            ],
+            "authorizationUrl": "https://audio-enhancer.plugins.monipix.com/authorize",
+            "tokenUrl": "https://audio-enhancer.plugins.monipix.com/oauth/token",
+            "registrationUrl": "https://audio-enhancer.plugins.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

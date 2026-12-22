@@ -1,0 +1,47 @@
+{
+  "name": "monipix-seedance-2-5",
+  "version": "1.0.3",
+  "description": "Generate 4-30s audio-native videos up to 4K using Seedance 2.5 and Seedance 2.5 Flash via third-party Monipix access.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=seedance_2_5&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=seedance_2_5&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "seedance 2.5",
+    "seedance 2.5 flash",
+    "4k ai video",
+    "audio native video",
+    "text to video",
+    "image to video",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Seedance 2.5 by Monipix",
+    "shortDescription": "4-30s Seedance 2.5 AI videos",
+    "longDescription": "Create 4-30s text-to-video and image-to-video clips with synchronized native audio directly in chat through your connected Monipix account, backed by Seedance 2.5 (480p to 4K) and Seedance 2.5 Flash (480p and 720p). Preview read-only preflight estimates before creating, animate reference images cleanly, and play finished clips inline. Independent third-party access provided by Monipix (SailorFlow LLC).",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=seedance_2_5&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=seedance_2_5&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=seedance_2_5&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=seedance_2_5&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Quote a 4s 480p 16:9 Seedance 2.5 Flash video of a high-speed train gliding past snowy alpine peaks",
+      "Create a 4s 480p Seedance 2.5 Flash video of ocean surf breaking along dark volcanic sand",
+      "Open Seedance 2.5 by Monipix studio to compare standard and flash modes and recent videos"
+    ],
+    "brandColor": "#059669",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

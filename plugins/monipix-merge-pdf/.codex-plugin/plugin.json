@@ -1,0 +1,50 @@
+{
+  "name": "monipix-merge-pdf",
+  "version": "1.0.0",
+  "description": "Combine 2 to 20 PDF files in custom order with optional page-range selection and custom output filename with your connected Monipix account.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=merge_pdf&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=merge_pdf&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "merge pdf",
+    "combine pdf",
+    "join pdf",
+    "pdf merger",
+    "merge pdf files",
+    "combine pdf pages",
+    "pdf page range",
+    "multi-file pdf",
+    "document merge",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Monipix: Merge PDF",
+    "shortDescription": "Combine multiple PDF files",
+    "longDescription": "Combine 2 to 20 uploaded PDF documents into one clean multi-page PDF directly in chat with your connected Monipix account with your connected Monipix account. Keep your exact file sequence, select specific 1-indexed page ranges per document (such as 1-3, 2,5, or all), set an optional PDF title and output filename, and download the merged PDF immediately.",
+    "developerName": "SailorFlow LLC",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=merge_pdf&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=merge_pdf&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=merge_pdf&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=merge_pdf&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Merge these 3 PDF contracts in order and name the output signed-packet.pdf",
+      "Combine pages 1-3 of the first PDF with all pages of the second PDF",
+      "Join these 4 monthly PDF statements into one combined annual report"
+    ],
+    "brandColor": "#FF5A36",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

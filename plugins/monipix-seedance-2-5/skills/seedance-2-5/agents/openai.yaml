@@ -1,0 +1,16 @@
+interface:
+  display_name: "Seedance 2.5 by Monipix"
+  short_description: "4-30s Seedance 2.5 AI videos"
+  brand_color: "#059669"
+  default_prompt: "Quote a 4s 480p 16:9 Seedance 2.5 Flash video of a high-speed train gliding past snowy alpine peaks"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-seedance-2-5"
+      description: "Opens Seedance 2.5 studio, uploads reference frames, prepares preflight estimates, creates 4-30s videos up to 4K, and checks status."
+      transport: "streamable_http"
+      url: "https://mcp-seedance-2-5.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

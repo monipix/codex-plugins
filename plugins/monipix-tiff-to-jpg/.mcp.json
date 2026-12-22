@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-tiff-to-jpg": {
+      "url": "https://mcp-tiff-to-jpg.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "tiff-to-jpg"
+            ],
+            "authorizationUrl": "https://mcp-tiff-to-jpg.monipix.com/authorize",
+            "tokenUrl": "https://mcp-tiff-to-jpg.monipix.com/oauth/token",
+            "registrationUrl": "https://mcp-tiff-to-jpg.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

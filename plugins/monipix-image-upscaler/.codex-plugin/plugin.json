@@ -1,0 +1,54 @@
+{
+  "name": "monipix-image-upscaler",
+  "version": "1.1.0",
+  "description": "Upscale photos and graphics to 2K, 4K, 8K, and 16K with pixel-preserving super-resolution on Monipix.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/tools/image-upscaler?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=image_upscaler&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/tools/image-upscaler?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=image_upscaler&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "ai image upscaler",
+    "4k image upscaler",
+    "8k upscaler",
+    "16k super resolution",
+    "enhance photo quality",
+    "unblur image",
+    "sharpen blurry photo",
+    "photo enhancer",
+    "upscale product photo",
+    "restore old photo",
+    "print ready upscale",
+    "increase image resolution",
+    "before after comparison",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Monipix AI Image Upscaler",
+    "shortDescription": "Upscale images to 2K–16K",
+    "longDescription": "Enlarge blurry, compressed, or low-resolution photos and product images up to 2K, 4K, 8K, or 16K with Monipix pixel-preserving super-resolution. Preserve original faces, logos, packaging text, and fine textures instead of redrawing the image, and inspect details with an interactive Before/After comparison slider directly in chat.",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/tools/image-upscaler?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=image_upscaler&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=image_upscaler&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=image_upscaler&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=image_upscaler&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Upscale this blurry product or portrait photo 4x to crisp 4K without altering faces or label text",
+      "Quote a 16x print-ready super-resolution upscale for this image without starting yet",
+      "Open Monipix Image Upscaler Studio to view supported scale tiers and recent upscales"
+    ],
+    "brandColor": "#FF5A36",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

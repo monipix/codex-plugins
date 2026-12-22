@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-ticket-maker": {
+      "url": "https://mcp-ticket-maker.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "ticket-maker"
+            ],
+            "authorizationUrl": "https://mcp-ticket-maker.monipix.com/authorize",
+            "tokenUrl": "https://mcp-ticket-maker.monipix.com/oauth/token",
+            "registrationUrl": "https://mcp-ticket-maker.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}
