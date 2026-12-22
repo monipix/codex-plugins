@@ -1,0 +1,16 @@
+interface:
+  display_name: "Monipix: Audio Joiner"
+  short_description: "Join & merge audio clips"
+  brand_color: "#7C3AED"
+  default_prompt: "Join these two attached MP3 clips into a single MP3 track"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-audio-joiner"
+      description: "Imports 2 to 6 audio or video clips into Monipix storage and merges them into one normalized MP3, WAV, M4A, or OGG track with optional crossfades."
+      transport: "streamable_http"
+      url: "https://audio-joiner.plugins.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

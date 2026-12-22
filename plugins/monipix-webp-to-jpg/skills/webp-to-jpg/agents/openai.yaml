@@ -1,0 +1,16 @@
+interface:
+  display_name: "Monipix: WebP to JPG"
+  short_description: "Convert WebP to JPG or PNG"
+  brand_color: "#FF5A36"
+  default_prompt: "Convert an uploaded WebP image to JPG or PNG."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-webp-to-jpg"
+      description: "Imports a WebP image into Monipix storage and converts it to JPG or PNG with quality and resize controls."
+      transport: "streamable_http"
+      url: "https://webp-to-jpg.plugins.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,47 @@
+{
+  "name": "monipix-pattern-maker",
+  "version": "1.0.1",
+  "description": "Create, edit, and extend 1-15s audio-native AI videos up to 1080p across xAI Grok Imagine Video 1.5 Lite, 1.5 Pro, first+last frames, up to 14 references, Video Edit, and Video Extend via third-party Monipix access.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=pattern_maker&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=pattern_maker&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "grok imagine video",
+    "grok 1.5 video",
+    "ai video generator",
+    "first last frame video",
+    "reference to video",
+    "video edit extend",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Grok Imagine Video by Monipix",
+    "shortDescription": "Grok Imagine 1.5 video studio",
+    "longDescription": "Create, edit, and extend 1-15s audio-native videos up to 1080p directly in chat through your connected Monipix account across Grok Imagine Video 1.5 Lite, 1.5 Pro, first+last frame interpolation, up to 14 reference images, Video Edit, and Video Extend. Preview read-only preflight estimates before running jobs, direct camera motion and lighting, and watch MP4 results inline. Independent third-party access provided by Monipix (SailorFlow LLC).",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=pattern_maker&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=pattern_maker&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=pattern_maker&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=pattern_maker&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Quote a 1s 480p 16:9 Grok Imagine 1.5 Lite video of warm evening waves breaking beside volcanic sea cliffs",
+      "Create a 5s 480p 16:9 Grok Imagine 1.5 Lite clip of amber streetlamps reflecting on rain-slick Tokyo tram tracks",
+      "Open Grok Imagine Video studio to inspect workflows, recent task IDs for edit or extend, and balance"
+    ],
+    "brandColor": "#6366F1",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

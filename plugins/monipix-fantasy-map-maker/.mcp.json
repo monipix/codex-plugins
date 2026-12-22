@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-fantasy-map-maker": {
+      "url": "https://mcp-fantasy-map-maker.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "fantasy-map-maker"
+            ],
+            "authorizationUrl": "https://mcp-fantasy-map-maker.monipix.com/authorize",
+            "tokenUrl": "https://mcp-fantasy-map-maker.monipix.com/oauth/token",
+            "registrationUrl": "https://mcp-fantasy-map-maker.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

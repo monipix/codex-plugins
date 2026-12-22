@@ -1,0 +1,16 @@
+interface:
+  display_name: "HappyWan by Monipix"
+  short_description: "2-45s HappyWan AI videos"
+  brand_color: "#1E40AF"
+  default_prompt: "Quote a 2s 480p 16:9 HappyWan video of lantern boats drifting across a misty river with soft audio"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-portrait-generator"
+      description: "Opens HappyWan studio, uploads optional opening frames, prepares preflight estimates, creates HappyWan 1.0 videos, and checks status."
+      transport: "streamable_http"
+      url: "https://mcp-portrait-generator.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

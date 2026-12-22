@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-pixel-art-maker": {
+      "url": "https://mcp-pixel-art-maker.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "pixel-art-maker"
+            ],
+            "authorizationUrl": "https://mcp-pixel-art-maker.monipix.com/authorize",
+            "tokenUrl": "https://mcp-pixel-art-maker.monipix.com/oauth/token",
+            "registrationUrl": "https://mcp-pixel-art-maker.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

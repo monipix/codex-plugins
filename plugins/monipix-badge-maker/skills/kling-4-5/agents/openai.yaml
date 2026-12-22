@@ -1,0 +1,16 @@
+interface:
+  display_name: "Kling 4.5 by Monipix"
+  short_description: "3-45s Kling 4.5 AI videos"
+  brand_color: "#0369A1"
+  default_prompt: "Quote a 5s 1080p 16:9 Kling 4.5 coastal convertible low-wheel to aerial orbit shot"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-badge-maker"
+      description: "Opens Kling 4.5 studio, imports start and optional ending keyframes, prepares preflight estimates, creates 3-45s 480p/1080p single-take videos, and checks status."
+      transport: "streamable_http"
+      url: "https://mcp-badge-maker.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

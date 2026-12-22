@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-youtube-banner": {
+      "url": "https://mcp-youtube-banner.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "youtube-banner"
+            ],
+            "authorizationUrl": "https://mcp-youtube-banner.monipix.com/authorize",
+            "tokenUrl": "https://mcp-youtube-banner.monipix.com/oauth/token",
+            "registrationUrl": "https://mcp-youtube-banner.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

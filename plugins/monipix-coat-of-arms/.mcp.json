@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-coat-of-arms": {
+      "url": "https://mcp-coat-of-arms.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "coat-of-arms"
+            ],
+            "authorizationUrl": "https://mcp-coat-of-arms.monipix.com/authorize",
+            "tokenUrl": "https://mcp-coat-of-arms.monipix.com/oauth/token",
+            "registrationUrl": "https://mcp-coat-of-arms.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

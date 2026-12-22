@@ -1,0 +1,47 @@
+{
+  "name": "monipix-youtube-banner",
+  "version": "1.0.0",
+  "description": "Create widescreen 16:9 safe-zone channel banner art for gaming, tech, vlog, finance, education, and music creators via Monipix.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=youtube_banner&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=youtube_banner&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "youtube banner",
+    "channel banner",
+    "channel art",
+    "16:9 banner",
+    "creator branding",
+    "safe zone",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "YouTube Banner by Monipix",
+    "shortDescription": "16:9 safe-zone channel banners",
+    "longDescription": "Design crisp widescreen 16:9 channel banners with central safe-zone framing for desktop, mobile, and TV displays directly in chat through your connected Monipix account. Choose gaming, tech, vlog, finance, education, or music presets, attach an optional creator photo or brand emblem, preview read-only preflight estimates, and inspect results inline. Independent third-party creative studio by SailorFlow LLC.",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=youtube_banner&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=youtube_banner&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=youtube_banner&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=youtube_banner&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Design a sleek tech YouTube channel banner for Signal & Circuit with centered safe-zone typography",
+      "Quote a 2K gaming channel banner for Nova Arcade with left title and right visual layout",
+      "Open YouTube Banner by Monipix studio to check creator niches, layouts, and recent banners"
+    ],
+    "brandColor": "#DC2626",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

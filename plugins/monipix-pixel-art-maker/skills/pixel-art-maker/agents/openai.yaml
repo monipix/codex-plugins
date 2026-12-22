@@ -1,0 +1,16 @@
+interface:
+  display_name: "Pixel Art Maker by Monipix"
+  short_description: "Create 8-bit & 16-bit sprites"
+  brand_color: "#15803D"
+  default_prompt: "Create a 16-bit SNES pixel art knight character sprite holding a glowing emerald sword"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-pixel-art-maker"
+      description: "Opens Pixel Art Maker by Monipix studio, imports optional reference images, prepares preflight estimates, generates 8-bit to 32-bit pixel art sprites, and checks status."
+      transport: "streamable_http"
+      url: "https://mcp-pixel-art-maker.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,16 @@
+interface:
+  display_name: "YouTube Banner by Monipix"
+  short_description: "16:9 safe-zone channel banners"
+  brand_color: "#DC2626"
+  default_prompt: "Design a sleek tech YouTube channel banner for Signal & Circuit with centered safe-zone typography"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-youtube-banner"
+      description: "Opens YouTube Banner by Monipix studio, imports an optional image reference, prepares preflight estimates, starts generation, and checks status."
+      transport: "streamable_http"
+      url: "https://mcp-youtube-banner.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

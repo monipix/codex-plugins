@@ -1,0 +1,16 @@
+interface:
+  display_name: "App Icon Maker by Monipix"
+  short_description: "1:1 iOS, Android & macOS icons"
+  brand_color: "#7C3AED"
+  default_prompt: "Design a 3D clay 1:1 iOS app icon featuring a folded origami compass needle in cobalt and warm coral"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-app-icon-maker"
+      description: "Opens App Icon Maker by Monipix studio, imports an optional image reference, prepares preflight estimates, starts generation, and checks status."
+      transport: "streamable_http"
+      url: "https://mcp-app-icon-maker.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

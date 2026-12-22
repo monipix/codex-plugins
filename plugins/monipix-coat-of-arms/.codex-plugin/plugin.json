@@ -1,0 +1,50 @@
+{
+  "name": "monipix-coat-of-arms",
+  "version": "1.0.3",
+  "description": "Generate 1K-4K images, native RGBA transparent PNGs, editable layered SVGs, direct 4K upscales, subject cutouts, and 3-6 layer PNG splits with Nano Banana 3 via third-party Monipix access.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=coat_of_arms&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=coat_of_arms&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "nano banana 3",
+    "4k image generator",
+    "transparent png",
+    "editable svg",
+    "4k image upscaler",
+    "background cutout",
+    "layer decomposition",
+    "web search image",
+    "reference image",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Nano Banana 3 by Monipix",
+    "shortDescription": "Nano Banana 3 4K, SVG & PNG",
+    "longDescription": "Create, edit, upscale, vectorize, segment, and layer-split 1K, 2K, and native 4K visuals directly in chat through your connected Monipix account, backed by Nano Banana 3. Supports 5 workflows (generate, direct 2K/4K upscale, editable layered SVG + PNG preview, transparent RGBA subject cutout, and 3-6 pixel-registered PNG layer decomposition), native transparent backgrounds, web and image search grounding, auto/min/medium/high thinking depth, 15 aspect ratios (including 4:1, 1:4, 8:1, and 1:8), and up to 14 reference images. Preview read-only preflight estimates before creating and view finished visuals inline. Independent third-party access provided by Monipix (SailorFlow LLC).",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=coat_of_arms&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=coat_of_arms&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=coat_of_arms&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=coat_of_arms&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Create a 1K transparent RGBA PNG sticker of a vintage brass compass with Nano Banana 3",
+      "Generate an editable layered SVG poster for PARIS JAZZ 2026 in 3:4 using Nano Banana 3",
+      "Open Nano Banana 3 by Monipix studio to inspect workflows, resolutions, and recent creations"
+    ],
+    "brandColor": "#B45309",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

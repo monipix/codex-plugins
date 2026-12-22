@@ -1,0 +1,16 @@
+interface:
+  display_name: "Fantasy Map Maker by Monipix"
+  short_description: "Draw fantasy world & RPG maps"
+  brand_color: "#92400E"
+  default_prompt: "Quote an aged parchment continent map with northern frost peaks, central emerald bay, and crisp kingdom labels"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-fantasy-map-maker"
+      description: "Opens Fantasy Map studio, uploads optional sketch references, prepares preflight estimates, creates fantasy maps and battlemaps, and checks status."
+      transport: "streamable_http"
+      url: "https://mcp-fantasy-map-maker.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

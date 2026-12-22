@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-cmyk-to-rgb": {
+      "url": "https://mcp-cmyk-to-rgb.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "cmyk-to-rgb"
+            ],
+            "authorizationUrl": "https://mcp-cmyk-to-rgb.monipix.com/authorize",
+            "tokenUrl": "https://mcp-cmyk-to-rgb.monipix.com/oauth/token",
+            "registrationUrl": "https://mcp-cmyk-to-rgb.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

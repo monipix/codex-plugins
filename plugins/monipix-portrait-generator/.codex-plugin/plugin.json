@@ -1,0 +1,48 @@
+{
+  "name": "monipix-portrait-generator",
+  "version": "1.1.2",
+  "description": "Generate 2-45s 480p, 720p, and 1080p text-to-video and image-to-video clips with native audio using HappyWan 1.0 via independent third-party Monipix access.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=portrait_generator&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=portrait_generator&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "happywan",
+    "happywan 1.0",
+    "ai video generator",
+    "text to video",
+    "image to video",
+    "native audio video",
+    "1080p video",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "HappyWan by Monipix",
+    "shortDescription": "2-45s HappyWan AI videos",
+    "longDescription": "Generate 2-45s text-to-video and image-to-video clips with synchronized native audio directly in chat through your connected Monipix account, backed by HappyWan 1.0. Choose 480p, 720p, or 1080p across flexible aspect ratios for both text briefs and opening reference frames, review read-only preflight estimates before creating, and play finished MP4 clips inline. Independent third-party access provided by Monipix (SailorFlow LLC).",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=portrait_generator&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=portrait_generator&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=portrait_generator&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=portrait_generator&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Quote a 2s 480p 16:9 HappyWan video of lantern boats drifting across a misty river with soft audio",
+      "Create a 2s 480p HappyWan clip of warm espresso pouring into a glass cup in morning sunlight",
+      "Open HappyWan by Monipix studio to check durations, resolutions, balance, and recent videos"
+    ],
+    "brandColor": "#1E40AF",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

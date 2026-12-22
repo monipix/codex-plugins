@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-id-card-maker": {
+      "url": "https://mcp-id-card-maker.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "id-card-maker"
+            ],
+            "authorizationUrl": "https://mcp-id-card-maker.monipix.com/authorize",
+            "tokenUrl": "https://mcp-id-card-maker.monipix.com/oauth/token",
+            "registrationUrl": "https://mcp-id-card-maker.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

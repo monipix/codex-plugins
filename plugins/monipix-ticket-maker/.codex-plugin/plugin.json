@@ -1,0 +1,48 @@
+{
+  "name": "monipix-ticket-maker",
+  "version": "1.0.2",
+  "description": "Create high-detail 1K, 2K, and native 4K editorial and typography images with crisp text layout, web search grounding, and up to 4 reference images using Nano Banana Pro via third-party Monipix access.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=ticket_maker&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=ticket_maker&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "nano banana pro",
+    "editorial image generator",
+    "typography poster",
+    "4k studio visuals",
+    "web search grounding",
+    "brand campaign art",
+    "reference image studio",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Nano Banana Pro by Monipix",
+    "shortDescription": "Create 1K-4K editorial images",
+    "longDescription": "Create high-detail 1K, 2K, and native 4K editorial visuals and typography-rich layouts directly in chat through your connected Monipix account, backed by Nano Banana Pro. Enable optional web search grounding, attach up to 4 reference images for consistent styling, craft crisp poster typography and controlled studio lighting, preview read-only preflight estimates before creating, and inspect finished outputs inline. Independent third-party access provided by Monipix (SailorFlow LLC).",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=ticket_maker&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=ticket_maker&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=ticket_maker&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=ticket_maker&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Quote a 4K 4:5 editorial magazine cover with serif headline typography and studio lighting via Nano Banana Pro",
+      "Generate a 2K 16:9 architectural studio photograph of a minimalist tea pavilion with warm limestone textures",
+      "Open Nano Banana Pro by Monipix studio to check supported 1K-4K options and recent editorial images"
+    ],
+    "brandColor": "#B45309",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

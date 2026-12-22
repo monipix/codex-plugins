@@ -1,0 +1,46 @@
+{
+  "name": "monipix-ico-converter",
+  "version": "1.1.0",
+  "description": "Create 30s to 240s studio songs and instrumentals with genre tags, custom lyrics, and reproducible seeds via ACE Music by Monipix.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=ico_converter&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=ico_converter&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "ace music",
+    "ace-step",
+    "ai song generator",
+    "ai instrumental",
+    "lyrics to music",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "ACE Music by Monipix",
+    "shortDescription": "ACE-Step 4-min AI song studio",
+    "longDescription": "Compose 30s, 60s, 120s, 180s, or full 240s vocal songs and studio instrumentals using ACE Studio ACE-Step 1.5 directly in chat through your connected Monipix account. Choose plain-language prompt-to-audio or structured genre tags with [verse] and [chorus] lyrics, control optional seed reproducibility, review read-only preflight estimates beforehand, and listen inline. Independent third-party access provided by Monipix (SailorFlow LLC).",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=ico_converter&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=ico_converter&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=ico_converter&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=ico_converter&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Quote a 60s ACE Music acoustic indie folk track with warm fingerpicked guitar and soft harmonies",
+      "Create a 120s ACE Music instrumental synth-funk bass groove at 112 BPM",
+      "Open ACE Music by Monipix studio to check supported song lengths and recent tracks"
+    ],
+    "brandColor": "#7C3AED",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

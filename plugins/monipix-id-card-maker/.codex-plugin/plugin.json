@@ -1,0 +1,48 @@
+{
+  "name": "monipix-id-card-maker",
+  "version": "1.2.0",
+  "description": "Turn a photo or sketch into a GLB model or a PNG/JPG CGI still. Use an existing GLB in a project.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=id_card_maker&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=id_card_maker&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "image to 3d",
+    "glb",
+    "3d model",
+    "3d figurine",
+    "3d clay art",
+    "isometric 3d",
+    "cgi render",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Image to 3D by Monipix",
+    "shortDescription": "Make GLB models or CGI stills",
+    "longDescription": "Start with an attached image or pick a front view in GLB Studio. Add optional views, choose PBR or clay, and review the quote before creating a downloadable GLB. Resume an existing task or use a delivered GLB on a product page with drag-to-rotate controls. For a still image, request a PNG or JPG CGI render.",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=id_card_maker&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=id_card_maker&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=id_card_maker&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=id_card_maker&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Turn my attached mug photo into a GLB, then add it to this product page with drag-to-rotate controls.",
+      "Open GLB Studio so I can pick a front photo and get a quote for a textured model.",
+      "Turn this flat mascot sketch into a soft matte clay 3D CGI visual render with warm studio rim lighting"
+    ],
+    "brandColor": "#9333EA",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

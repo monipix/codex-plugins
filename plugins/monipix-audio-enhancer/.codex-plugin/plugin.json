@@ -1,0 +1,48 @@
+{
+  "name": "monipix-audio-enhancer",
+  "version": "1.0.0",
+  "description": "Denoise, level, and clarify voice recordings, podcasts, or video audio tracks with studio presets and loudness normalization with your connected Monipix account.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=audio_enhancer&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=audio_enhancer&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "audio enhancer",
+    "denoise audio",
+    "remove background noise",
+    "voice enhancer",
+    "podcast audio cleanup",
+    "loudness normalize",
+    "clean voice memo",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Monipix: Audio Enhancer",
+    "shortDescription": "Denoise & enhance voice audio",
+    "longDescription": "Clean noisy voice memos, podcasts, interviews, and video soundtracks directly in chat with your connected Monipix account. Choose voice_clean, podcast_studio, meeting_clarity, or music_warm presets with spectral noise reduction, dynamic voice leveling, and EBU R128 loudness normalization, then preview inline and download MP3, WAV, M4A, or FLAC.",
+    "developerName": "SailorFlow LLC",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=audio_enhancer&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=audio_enhancer&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=audio_enhancer&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=audio_enhancer&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Clean background noise from this voice recording with the podcast_studio preset",
+      "Enhance this Zoom meeting recording for clearer speech and save as 192k MP3",
+      "Remove room hiss from this audio clip with strong denoising and loudness normalization"
+    ],
+    "brandColor": "#FF5A36",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

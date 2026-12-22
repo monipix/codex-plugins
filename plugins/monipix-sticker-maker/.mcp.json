@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-sticker-maker": {
+      "url": "https://sticker-maker.plugins.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "sticker-maker"
+            ],
+            "authorizationUrl": "https://sticker-maker.plugins.monipix.com/authorize",
+            "tokenUrl": "https://sticker-maker.plugins.monipix.com/oauth/token",
+            "registrationUrl": "https://sticker-maker.plugins.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

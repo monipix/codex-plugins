@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-badge-maker": {
+      "url": "https://mcp-badge-maker.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "badge-maker"
+            ],
+            "authorizationUrl": "https://mcp-badge-maker.monipix.com/authorize",
+            "tokenUrl": "https://mcp-badge-maker.monipix.com/oauth/token",
+            "registrationUrl": "https://mcp-badge-maker.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

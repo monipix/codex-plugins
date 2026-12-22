@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-dpi-converter": {
+      "url": "https://mcp-dpi-converter.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "dpi-converter"
+            ],
+            "authorizationUrl": "https://mcp-dpi-converter.monipix.com/authorize",
+            "tokenUrl": "https://mcp-dpi-converter.monipix.com/oauth/token",
+            "registrationUrl": "https://mcp-dpi-converter.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

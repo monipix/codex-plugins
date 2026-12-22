@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-image-vectorizer": {
+      "url": "https://mcp-image-vectorizer.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "image-vectorizer"
+            ],
+            "authorizationUrl": "https://mcp-image-vectorizer.monipix.com/authorize",
+            "tokenUrl": "https://mcp-image-vectorizer.monipix.com/oauth/token",
+            "registrationUrl": "https://mcp-image-vectorizer.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

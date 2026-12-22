@@ -1,0 +1,16 @@
+interface:
+  display_name: "Midjourney by Monipix"
+  short_description: "Midjourney V9 4-grids & 2K"
+  brand_color: "#B45309"
+  default_prompt: "Create a dramatic atmospheric Midjourney V9 concept art 4-grid of a sunken library --ar 16:9"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-tiff-to-jpg"
+      description: "Opens Midjourney by Monipix studio, uploads references, quotes V9 workflows, runs generate/variation/remix/retexture/remove_bg, and polls status."
+      transport: "streamable_http"
+      url: "https://mcp-tiff-to-jpg.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

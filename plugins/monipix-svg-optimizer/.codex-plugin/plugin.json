@@ -1,0 +1,46 @@
+{
+  "name": "monipix-svg-optimizer",
+  "version": "1.0.0",
+  "description": "Minify SVG vectors by rounding path precision, stripping comments, removing editor namespaces, and collapsing empty groups using Monipix.",
+  "author": {
+    "name": "SailorFlow LLC",
+    "url": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=svg_optimizer&utm_content=plugin_author"
+  },
+  "homepage": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=svg_optimizer&utm_content=plugin_homepage",
+  "license": "Proprietary",
+  "keywords": [
+    "svg optimizer",
+    "minify svg",
+    "compress svg",
+    "clean svg",
+    "svg minifier",
+    "monipix"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SVG Optimizer by Monipix",
+    "shortDescription": "Minify and clean SVG files",
+    "longDescription": "Reduce SVG file size cleanly with your connected Monipix account. Round floating-point coordinates in path data and viewBox attributes, strip XML comments, metadata, and Inkscape/Sodipodi/Sketch namespaces, shorten #RRGGBB colors to #rgb, and remove empty groups while sanitizing unsafe markup.",
+    "developerName": "SailorFlow LLC",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://monipix.com/?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=svg_optimizer&utm_content=directory_website",
+    "supportURL": "https://monipix.com/contact?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=svg_optimizer&utm_content=directory_support",
+    "privacyPolicyURL": "https://monipix.com/privacy-policy?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=svg_optimizer&utm_content=directory_privacy",
+    "termsOfServiceURL": "https://monipix.com/terms-of-service?ref=chatgpt_plugin&utm_source=chatgpt&utm_medium=plugin&utm_campaign=svg_optimizer&utm_content=directory_terms",
+    "defaultPrompt": [
+      "Optimize this SVG file with 2-decimal precision and strip editor namespaces",
+      "Minify this inline SVG markup and report exact byte reduction statistics",
+      "Inspect SVG optimization options in SVG Optimizer by Monipix"
+    ],
+    "brandColor": "#7C3AED",
+    "composerIcon": "./assets/composer-icon.png",
+    "composerIconDark": "./assets/composer-icon-dark.png",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

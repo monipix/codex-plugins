@@ -1,0 +1,16 @@
+interface:
+  display_name: "Mureka V9.5 by Monipix"
+  short_description: "AI songs & instrumental music"
+  brand_color: "#FF5A36"
+  default_prompt: "Open Mureka V9.5 by Monipix audio studio to inspect song and instrumental workflows"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-sticker-maker"
+      description: "Plan song arrangements, validate Mureka V9.5 song or instrumental quotes, submit confirmed music tasks, and retrieve audio tracks with timed lyric sections."
+      transport: "streamable_http"
+      url: "https://sticker-maker.plugins.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

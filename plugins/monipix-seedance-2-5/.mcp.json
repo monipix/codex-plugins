@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "monipix-seedance-2-5": {
+      "url": "https://mcp-seedance-2-5.monipix.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "seedance-2-5"
+            ],
+            "authorizationUrl": "https://mcp-seedance-2-5.monipix.com/authorize",
+            "tokenUrl": "https://mcp-seedance-2-5.monipix.com/oauth/token",
+            "registrationUrl": "https://mcp-seedance-2-5.monipix.com/oauth/register"
+          }
+        }
+      }
+    }
+  }
+}

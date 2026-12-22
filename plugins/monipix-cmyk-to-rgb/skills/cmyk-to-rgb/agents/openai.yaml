@@ -1,0 +1,16 @@
+interface:
+  display_name: "Seed3D by Monipix"
+  short_description: "Seed3D 3.0 GLB & 3D CGI studio"
+  brand_color: "#7C3AED"
+  default_prompt: "Turn my attached ceramic mug photo into a Seed3D 3.0 4K PBR GLB 3D model and quote the estimate first"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-cmyk-to-rgb"
+      description: "Reconstruct a Seed3D 3.0 4K/8K PBR GLB 3D mesh from 1-6 reference views, import a GLB into Codex, or create a 3D CGI render."
+      transport: "streamable_http"
+      url: "https://mcp-cmyk-to-rgb.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

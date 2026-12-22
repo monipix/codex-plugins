@@ -1,0 +1,16 @@
+interface:
+  display_name: "Nano Banana Pro by Monipix"
+  short_description: "Create 1K-4K editorial images"
+  brand_color: "#B45309"
+  default_prompt: "Quote a 4K 4:5 editorial magazine cover with crisp serif headline typography and studio key lighting using Nano Banana Pro"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "monipix-ticket-maker"
+      description: "Opens the Nano Banana Pro studio, uploads up to 4 reference images, prepares preflight estimates, creates 1K-4K editorial images, and checks task status."
+      transport: "streamable_http"
+      url: "https://mcp-ticket-maker.monipix.com/mcp"
+
+policy:
+  allow_implicit_invocation: true
